@@ -21,5 +21,9 @@
             Title="About"
             ContentTemplate="{DataTemplate local:AboutPage}"
             Route="AboutPage" />
+        <ShellContent
+    Title="My Shops"
+    ContentTemplate="{DataTemplate local:ShopEntryPage}"
+    Route="ShopEntryPage" />
     </TabBar>
 </Shell>

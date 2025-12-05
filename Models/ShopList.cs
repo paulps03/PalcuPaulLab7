@@ -1,5 +1,6 @@
 ﻿using SQLite;
 using System;
+using SQLiteNetExtensions.Attributes;
 
 namespace PalcuPaulLab7.Models
 {
@@ -12,5 +13,8 @@ namespace PalcuPaulLab7.Models
         public string Description { get; set; }
 
         public DateTime Date { get; set; }
+
+        [ForeignKey(typeof(Shop))]
+        public int ShopID { get; set; }
     }
 }
